@@ -3,3 +3,13 @@ html {
     color: lime;
 }
 
+header {
+    border: 2px solid lime;
+    padding: 1rem;
+}
+
+header #nav-wrapper ul {
+    display: flex;
+    border: 1px solid deeppink;
+}
+
